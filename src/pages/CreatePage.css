@@ -1,0 +1,79 @@
+.create-page {
+  min-height: 100vh;
+  width: 100vw;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+}
+
+.create-card {
+  width: 100%;
+  max-width: 900px;
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+h1 {
+  margin: 0;
+  color: #2e7d32;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  outline: none;
+}
+
+textarea {
+  min-height: 100px;
+  resize: none;
+  grid-column: span 2;
+}
+
+input:focus, textarea:focus {
+  border-color: #2e7d32;
+}
+
+.preview {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.preview img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+}
+
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #2e7d32;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #256628;
+}

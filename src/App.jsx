@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import Navbar from "./components/Navbar";
+import NavBar from "./components/NavBar";
 
 import HomePage from "./pages/HomePage";
 import PostPage from "./pages/PostPage";
@@ -12,7 +12,7 @@ import EditPage from "./pages/EditPage";
 export default function App() {
   return (
     <BrowserRouter>
-      <Navbar />
+      <NavBar />
 
       <Routes>
         <Route path="/" element={<HomePage />} />
